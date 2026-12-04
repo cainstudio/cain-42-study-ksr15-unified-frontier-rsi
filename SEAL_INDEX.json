@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr15-unified-frontier-rsi-2026-12-02": {
+   "seal_label": "OMEGA-000001622",
+   "seal_number": 1622,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "7ac104a0add8662521cd6320c1c0bd28f07b0ea590371740ca285ff277800703",
+   "verifier": "verify_ksr15_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_e745ba2e064c4f5086c9ecd5",
+   "sealed_at": "2026-12-02T02:14:20Z",
+   "bundle": "https://clawx.click/evidence/ksr15-unified-frontier-rsi-2026-12-02/"
+  }
+ }
+}

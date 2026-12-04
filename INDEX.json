@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr15-unified-frontier-rsi-2026-12-02",
+  "seal": "OMEGA-000001622",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-02T02:14:20Z",
+  "sealed_merkle_root": "7ac104a0add8662521cd6320c1c0bd28f07b0ea590371740ca285ff277800703",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]
